@@ -1,0 +1,28 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "quotespark-281f7",
+          "appId": "1:345569852080:android:a5e44e77aea047c5c41975",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "quotespark-281f7",
+          "configurations": {
+            "android": "1:345569852080:android:a5e44e77aea047c5c41975",
+            "web": "1:345569852080:web:a5e44e77aea047c5c41975",
+            "windows": "1:345569852080:web:a5e44e77aea047c5c41975"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "345569852080",
+    "project_id": "quotespark-281f7",
+    "storage_bucket": "quotespark-281f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:345569852080:android:a5e44e77aea047c5c41975",
+        "android_client_info": {
+          "package_name": "com.marwadiuniversity.quotespark"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzeQLgeeEfqFEUs-59J4sxucTHbRTM3Mg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
